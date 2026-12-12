@@ -1,0 +1,13 @@
+# Private research inputs and outputs
+/data/*.json
+/reference_outputs/cohort_788_exclusion_detail.csv
+/reference_outputs/*representative*.csv
+/generated_outputs/
+/private/
+*.xlsx
+*.xls
+*.zip
+.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
